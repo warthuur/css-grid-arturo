@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ejercicio numero 9 de uso del Grid: flujo de llenado</title>
+<style>
+  .tabla section{
+    background: #697C88;
+    color: white;
+    padding: 18px;
+  }
+  .tabla{
+    font-family: sans-serif;
+    display: grid;
+    grid-gap: 1px;
+    grid-template-rows: repeat(3, auto);
+    grid-auto-flow: column dense;
+    margin: 0 auto;
+    width: 300px;
+  } 
+</style>
+<body>
+<main class="tabla">
+  <section class="celda1"> celda 1 </section>
+  <section class="celda2"> celda 2</section>
+  <section class="celda3"> celda 3</section>
+  <section class="celda4"> celda 4</section>
+  <section class="celda5"> celda 5</section>
+  <section class="celda6"> celda 6</section>
+</main>
+</body>
+</html>

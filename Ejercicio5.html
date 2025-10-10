@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang=msection">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ejercicio numero 5 de uso del Grid</title>
+<style>
+  .tabla{
+    display: grid;
+    grid-gap: 1px;
+    grid-template-columns: repeat(4, 1fr);
+    margin: 0 auto;
+    width: 500px;
+  } 
+  .tabla section{
+    background: #697C88;
+    color: white;
+    padding: 18px;
+    text-align: center;
+  }
+  .cabecera{
+      grid-column: 1 / span 3;
+      grid-row: 1
+  }
+  .sidebar{
+      grid-column: 4;
+      grid-row: 1/ span 2;
+      justify-content: center;
+      align-items: center;
+  }
+</style>
+<style type="text/css" id="operaUserStyle"></style></head>
+<body>
+<main class="tabla">
+  <section class="cabecera"> celda 1 </section>
+  <section class="sidebar"> celda 2</section>
+  <section> celda 3</section>
+  <section> celda 4</section>
+  <section> celda 5</section>
+</main>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ejercicio numero 3 de uso del Grid: cabecera y sidebar</title>
+<style>
+  .tabla{
+    display: grid;
+    grid-gap: 1px;
+    grid-template-columns: 100px repeat(2,150px);
+    margin: 0 auto;
+    width: fit-content;
+  } 
+  .tabla section{
+    background: #697C88;
+    color: white;
+    padding: 18px;
+    text-align: center;
+  }
+  .cabecera{
+    grid-column: 1/4;
+  }
+  .sidebar{
+    grid-row: 2/ span 3
+  }
+</style>
+<style type="text/css" id="operaUserStyle"></style></head>
+<body>
+<main class="tabla">
+  <section class="cabecera"> celda 1</section>
+  <section class="sidebar"> celda 2</section>
+  <section> celda 3</section>
+  <section> celda 4</section>
+  <section> celda 5</section>
+  <section> celda 6</section>
+</main>
+
+
+</body></html>

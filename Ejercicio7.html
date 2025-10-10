@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ejercicio numero 7 de uso del Grid: celda vacía</title>
+<style>
+  .tabla section{
+    background: #697C88;
+    color: white;
+    padding: 18px;
+  }
+  .tabla{
+    display: grid;
+    grid-gap: 1px;
+    grid-template-columns: repeat(3, 150px);
+    grid-template-areas: 
+      '   .   celda1 celda1'
+      'celda2 celda3 celda3 '
+      'celda4 celda4 celda4 ';
+    margin: 0 auto;
+    width: 400px
+  } 
+  .tabla .celda1{ grid-area: celda1; text-align: center; background:#A7690F }
+  .tabla .celda2{ grid-area: celda2; text-align: center;  }
+  .tabla .celda3{ grid-area: celda3}
+  .tabla .celda4{ grid-area: celda4; text-align: center; background:#5A5C5C}
+</style>
+<body>
+<main class="tabla">
+  <section class="celda1"> celda 1 </section>
+  <section class="celda2"> celda 2</section>
+  <section class="celda3"> celda 3:<br> contenido que marca el alto de la parte central de la página</section>
+  <section class="celda4"> celda 4</section>
+</main>
+</body>
+</html>

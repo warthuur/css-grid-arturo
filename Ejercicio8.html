@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ejercicio numero 8 de uso del Grid: orden</title>
+<style>
+  .tabla div{
+    background: #697C88;
+    color: white;
+    padding: 18px;
+  }
+  .tabla{
+    font-family: sans-serif;
+    display: grid;
+    grid-gap: 1px;
+    grid-template-columns: repeat(3, 150px);
+    margin: 0 auto;
+    width: fit-content;
+  } 
+  .celda1{
+    order: 2
+  }
+</style>
+<style type="text/css" id="operaUserStyle"></style></head>
+<body>
+<main class="tabla">
+  <section class="celda1"> celda 1 </section>
+  <section class="celda2"> celda 2</section>
+  <section class="celda3"> celda 3</section>
+  <section class="celda4"> celda 4</section>
+  <section class="celda5"> celda 5</section>
+  <section class="celda6"> celda 6</section>
+</main>
+</body>
+</html>
